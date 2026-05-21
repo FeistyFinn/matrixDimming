@@ -43,8 +43,9 @@ while(True):
             flag_red_ball = 1
             cv2.circle(frame, (int(x), int(y)), int(radius), (0, 255, 255), 2)
             cv2.circle(frame, centre, 3, (0, 0, 255), -1)
+        print((x,y),radius)
+
     cv2.imshow('Frame', frame)
-    print((x,y),radius)
     k = cv2.waitKey(5)&0xFF
     if k == 27:
         break
